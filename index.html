@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Junebug Estimator</title>
+</head>
+<body>
+    <h1>Junebug Estimate Calculator</h1>
+    <h3>Customer Name</h3>
+    <label for="customerName">Enter Customer Name:</label>
+    <input type="text" id="customerName" name="customerName">
+
+    <h3>Services Provided</h3>
+    <label for="serviceType">Select service type:</label>
+    <select id="serviceType" name="serviceType">
+        <option value="mowing">Painting</option>
+        <option value="brush removal/cleanup">Flooring</option>
+        <option value="pressure washing">Decking</option>
+        <option value="landscaping">Landscaping</option>
+        <option value="other">Other</option>
+    </select>
+
+    <h3>Service Needed</h3>
+    <label for="service">Describe Service:</label>
+    <textarea id="service" placeholder="Provide details here..."></textarea>
+
+    <h3>Project Photos</h3>
+    <label for="projectPhotos">Upload project pictures:</label>
+    <input type="file" id="projectPhotos" name="projectPhotos" accept="image/*" multiple>
+
+    <h3>Contact Information</h3>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email">
+
+    <label for="phone">Phone:</label>
+    <input type="tel" id="phone" name="phone">
+
+    <button id="submit">Submit</button>
+</body>
+</html>
